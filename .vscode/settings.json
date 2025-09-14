@@ -1,0 +1,7 @@
+{
+    "cmake.ignoreCMakeListsMissing": true,
+    "editor.wordWrap": "bounded",
+    "workbench.colorTheme": "Default Dark+",
+    "editor.minimap.autohide": "mouseover",
+    "editor.formatOnSave": false
+}
